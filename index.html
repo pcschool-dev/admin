@@ -324,10 +324,10 @@
            อัปเดตระบบให้แก้ deployment นี้เป็นเวอร์ชันใหม่ ห้ามสร้าง New deployment เพราะจะได้ /exec ใหม่
            ระบบเปิดแบบนิรนาม ตัวตนมาจากชื่อผู้ใช้ + รหัส PIN ที่หน้านี้ส่งไปตรวจ (pinlogin.js ของระบบแอดมิน)
            จึงใช้ลิงก์ /macros/s/ ธรรมดา ไม่ใช่ /a/macros/pcschool.ac.th/ ซึ่งพาไปหน้าล็อกอิน Google */
-        const baseAppScript = "https://script.google.com/macros/s/AKfycbzqNQTb1K5BgsHG9lme2uzDzdw2H6fxLe042twStbrLlQfOk7B5NwSjz4PjzOzNX_HUsg/exec";
+        const baseAppScript = "https://pcadmit.web.app/admin/exec";
         /* กรอบระบบใช้ /a/macros/pcschool.ac.th/ (20 ต.ค. 69): เบราว์เซอร์ที่ล็อกอิน Google หลายบัญชี /macros/s/ ถูกพาไป /macros/u/N/ ของบัญชีที่ไม่มีสิทธิ์ ได้ 404
            ส่วน fetch เข้าสู่ระบบ (doPost) ยังใช้ /macros/s/ ด้านบน ไม่มีคุกกี้ ไม่ต้องเลือกบัญชี */
-        const frameAppScript = "https://script.google.com/a/macros/pcschool.ac.th/s/AKfycbzqNQTb1K5BgsHG9lme2uzDzdw2H6fxLe042twStbrLlQfOk7B5NwSjz4PjzOzNX_HUsg/exec";
+        const frameAppScript = "https://pcadmit.web.app/admin/app";
 
         // ฟังก์ชันช่วยปิด Loading แบบนิ่มนวล
         function hideLoader() {
