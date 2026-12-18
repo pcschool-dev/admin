@@ -157,7 +157,7 @@
             <div class="msg" id="loginMsg" role="alert"></div>
             <div id="gArea" hidden>
                 <div class="gbox" id="gBtn"></div>
-                <p class="gnote">ใช้บัญชี @pcschool.ac.th</p>
+                <p class="gnote">ใช้บัญชีโรงเรียนหรือ Gmail ส่วนตัวที่ผูกไว้</p>
                 <div class="or">หรือใช้ชื่อผู้ใช้และรหัสผ่าน</div>
             </div>
             <div class="field">
@@ -566,7 +566,7 @@
                 if (gInit || !(window.google && google.accounts && google.accounts.id)) return;
                 gInit = true;
                 google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: onGoogle, auto_select: true,
-                    hd: 'pcschool.ac.th', context: 'signin', ux_mode: 'popup', use_fedcm_for_prompt: true, cancel_on_tap_outside: false });
+                    context: 'signin', ux_mode: 'popup', use_fedcm_for_prompt: true, cancel_on_tap_outside: false });
                 renderGoogle();
             }
             function renderGoogle() {
